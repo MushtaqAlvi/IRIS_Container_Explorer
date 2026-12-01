@@ -15,7 +15,7 @@
     "@kaoto/camel-catalog": "0.5.5",
     "@kaoto/kaoto": "2.11.0",
     "@monaco-editor/react": "4.7.0",
-    "@patternfly/patternfly": "6.5.2",
+    "@patternfly/patternfly": "6.7.0",
     "@patternfly/react-code-editor": "6.5.1",
     "@patternfly/react-core": "6.5.1",
     "@patternfly/react-drag-drop": "6.5.1",
